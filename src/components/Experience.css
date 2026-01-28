@@ -1,0 +1,94 @@
+.experience__list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.experience__card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.experience__card:hover {
+  border-color: rgba(34, 211, 238, 0.25);
+  box-shadow: var(--shadow);
+}
+
+.experience__header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.experience__role {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 0.25rem;
+}
+
+.experience__company {
+  color: var(--accent);
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.experience__meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+}
+
+.experience__period {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.experience__type {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  background: var(--bg-elevated);
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+}
+
+.experience__bullets {
+  list-style: none;
+  padding-left: 0;
+}
+
+.experience__bullets li {
+  position: relative;
+  padding-left: 1.25rem;
+  margin-bottom: 0.6rem;
+  color: var(--text);
+}
+
+.experience__bullets li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 5px;
+  height: 5px;
+  background: var(--accent);
+  border-radius: 50%;
+}
+
+.experience__bullets li:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 640px) {
+  .experience__meta {
+    align-items: flex-start;
+  }
+}
